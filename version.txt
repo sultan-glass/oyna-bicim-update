@@ -1,7 +1,7 @@
-TyoLkRus94oa8lyMKdfwE/BBIO3yXnMeyTOhbM95oysduvypSypgHMuCeMHhFrIL0r5Lbes8u3nYFCKSEsdYGg==
-version=1.2.11
-file=oyna-bicim-1.2.11.bin
-size=4024602
-sha256=3eef474fbc55db13aaaaf98cad04c4caa5af60ab78258d0fbb44ed0a970bb295
-ru=• «С фото»: размеры с рукописного листка сами попадают в список деталей\n• Рабочие окна в панели справа, новый экран цеха\n• Расчёт: одинаковые листы и большой деловой остаток\n• Оператор, количество резов, цвет кромок, списки стёкол и рамок
-uz=• «Fotodan»: qoğozdagi ölçamlar detallar röyxatiga özi tuşadi\n• Iş oynalari öng panelda, yangi «Ustaxona» ekrani\n• Hisoblaş: bir xil varaqlar va katta yaroqli qoldiq\n• Operator, kesişlar soni, qirra rangi, oynalar va ramkalar röyxati
+ZhD/zzwq/iLG5kdTJ++bREFsqBgmwwFelw826o4tz8sJG4HR0X2eTliypyw0VEaOStkHsfu+F3lDWnrr2Iw7fg==
+version=1.2.12
+file=oyna-bicim-1.2.12.bin
+size=4049215
+sha256=926c31a7714a86d06ff7a42da4e10ea03a8da344834869e768ce8162e3932141
+ru=• Настоящее стекло и зеркало на карте, в «Панно» и в «Цехе»\n• Фацет и еврокромка видны на деталях, ширина фацета пишется в названии\n• Живой блик на детали под мышкой\n• «Панно»: новые картинки выбора, резка косыми полосами экономит стекло
+uz=• Xarita, «Panno» va «Ustaxona»da haqiqiy oyna va közgu körinişi\n• Fatset va yevroqirra detallarda körinadi, fatset kengligi nomida yoziladi\n• Sichqonça ostidagi detalda jonli yaltiraş\n• «Panno»: yangi tanlov rasmlari, qiya tasmalar bilan kesiş oynani tejaydi
