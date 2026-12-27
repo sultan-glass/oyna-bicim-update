@@ -1,7 +1,7 @@
-VCmRcHQZ15j4dNYRTzf5d/GecFpCG+uIA7s6v8sL8zpoCPTMm+FFh++Tsbb2mVJ+8NK5m6w4xe6T3rsBtp11Cg==
-version=1.2.13
-file=oyna-bicim-1.2.13.bin
-size=4051667
-sha256=a53a58f9fb3960a6379316b672e5b8afb89532a1dbb77f565f9a443eb3ae616c
-ru=• Блик играет на самом стекле: полосы света проплывают по детали под мышкой\n• «Панно»: сколько штук целых и половинок, по размерам и зеркалам\n• Золотое зеркало\n• В списке зеркал видно цвет, зеркала стоят первыми
-uz=• Yaltiraş oynaning özida: yoruğlik yöllari detal böylab suzib ötadi\n• «Panno»: neçta butun va neçta yarimta, ölçam va közgular böyiça\n• Oltin rang közgu\n• Közgular röyxatida rangi körinadi, közgular birinçi turadi
+nbMXarOc8dNdf33U3eD9JEaVO0wKYJjiEW1mvka0hKuXb+S5oA/SEZ9DM1aEJ/SX6FOIK3bTam50m6HhNP3RwQ==
+version=1.2.14
+file=oyna-bicim-1.2.14.bin
+size=4055069
+sha256=d1cc74bd422fdba9b3736315f82fe8ef9e5e00ce23a4410f7acf93877e57f7be
+ru=• «Панно»: каждая деталь нарисована, рядом сколько штук и все размеры\n• Левые и правые детали посчитаны вместе\n• Новая форма капли, прежние заказы не меняются\n• Окно «Панно» удобно и на маленьком экране
+uz=• «Panno»: har bir detal çizilgan, yonida neçta va hamma ölçamlari\n• Çap va öng detallar birga sanaladi\n• Tomçining yangi şakli, eski buyurtmalar özgarmaydi\n• «Panno» oynasi kiçik ekranda ham qulay
