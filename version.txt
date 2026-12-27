@@ -1,7 +1,7 @@
-52mTDv1ctqWdkiWoQ03Ej+Utk/+lNtcSJx7FlS1B1b3C8RGrunjq8HNrfo2zln3moMFpsPTtNOR/eXKnsMjSng==
-version=1.1.0
-file=oyna-bicim-1.1.0.bin
-size=521756
-sha256=b09eb7151e87b12fa725029fad0cb3b47f3b20013189a80f33d28c5799daa629
-ru=• Раздел «Панно»: ромбы, соты, пики с ромбами, плетёнка, квадраты, кирпичи\n• «Спросить ИИ»: ответы на вопросы о заказе, работает без интернета\n• Кнопка «Обновить»: новая версия ставится одним нажатием
-uz=• «Panno» bölimi: romblar, asalari uyasi, uçli va romblar, toqima, kvadratlar, ğiştlar\n• «SI dan söraş»: buyurtma haqidagi savollarga javob beradi, internetsiz işlaydi\n• «Yangilaş» tugmasi: yangi versiya bir bosişda örnatiladi
+TyoLkRus94oa8lyMKdfwE/BBIO3yXnMeyTOhbM95oysduvypSypgHMuCeMHhFrIL0r5Lbes8u3nYFCKSEsdYGg==
+version=1.2.11
+file=oyna-bicim-1.2.11.bin
+size=4024602
+sha256=3eef474fbc55db13aaaaf98cad04c4caa5af60ab78258d0fbb44ed0a970bb295
+ru=• «С фото»: размеры с рукописного листка сами попадают в список деталей\n• Рабочие окна в панели справа, новый экран цеха\n• Расчёт: одинаковые листы и большой деловой остаток\n• Оператор, количество резов, цвет кромок, списки стёкол и рамок
+uz=• «Fotodan»: qoğozdagi ölçamlar detallar röyxatiga özi tuşadi\n• Iş oynalari öng panelda, yangi «Ustaxona» ekrani\n• Hisoblaş: bir xil varaqlar va katta yaroqli qoldiq\n• Operator, kesişlar soni, qirra rangi, oynalar va ramkalar röyxati
