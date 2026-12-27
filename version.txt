@@ -1,7 +1,7 @@
-fShRlhTtkOA+jbf2QcYvLSCMaBLbC9bA1yKKF6trK5Q7MUr6MubujkxczRjbcvU0UGdUWrB0XMd7pktOQEMU9A==
-version=1.2.15
-file=oyna-bicim-1.2.15.bin
-size=4067035
-sha256=807037912630a8dbb1ef4f85e8db3f238b65cbd5d81079169726be982228bb1b
-ru=• «Панно»: новые рисунки «Овальные лепестки», «Плетёные соты» и «Звезда из ромбов»\n• В одном панно можно ставить несколько цветов: щёлкните по детали на рисунке\n• Для высокой стены детали с размерами стоят сбоку, рисунок крупнее\n• Кнопки со значком и словом у всех списков
-uz=• «Panno»: yangi naqşlar — oval barglar, toqima uyalar va romblardan yulduz\n• Bitta pannoda bir neçta rang qöyiş mumkin: rasmdagi detalni bosing\n• Baland devorda detallar ölçamlari bilan yonda turadi, rasm kattaroq\n• Hamma röyxatlarda belgili va sözli tugmalar
+B7wvQD4JAogKk58rAAAHX54nLGY+qDWGKHLmNh27cHXZfA14jmxKq+fe9HldJlbq51JY0WNMURLaW3//eqUbyw==
+version=1.2.16
+file=oyna-bicim-1.2.16.bin
+size=4068273
+sha256=f1606cd4f57809bca62fd8e3b33da32f85621952ab4b900a781cce2a0b01385c
+ru=• Карта: если деталь тянут на лист из другого стекла или зеркала, программа прямо у детали пишет, почему нельзя\n• Над листами видно, какое это стекло или зеркало, если в заказе их несколько
+uz=• Karta: detal boşqa oyna varağiga surilsa, dastur nega bölmasligini detal yonida yozadi\n• Buyurtmada bir neçta oyna bölsa, har bir varaq ustida qaysi oyna ekani körinadi
