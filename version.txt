@@ -1,7 +1,7 @@
-nbMXarOc8dNdf33U3eD9JEaVO0wKYJjiEW1mvka0hKuXb+S5oA/SEZ9DM1aEJ/SX6FOIK3bTam50m6HhNP3RwQ==
-version=1.2.14
-file=oyna-bicim-1.2.14.bin
-size=4055069
-sha256=d1cc74bd422fdba9b3736315f82fe8ef9e5e00ce23a4410f7acf93877e57f7be
-ru=• «Панно»: каждая деталь нарисована, рядом сколько штук и все размеры\n• Левые и правые детали посчитаны вместе\n• Новая форма капли, прежние заказы не меняются\n• Окно «Панно» удобно и на маленьком экране
-uz=• «Panno»: har bir detal çizilgan, yonida neçta va hamma ölçamlari\n• Çap va öng detallar birga sanaladi\n• Tomçining yangi şakli, eski buyurtmalar özgarmaydi\n• «Panno» oynasi kiçik ekranda ham qulay
+fShRlhTtkOA+jbf2QcYvLSCMaBLbC9bA1yKKF6trK5Q7MUr6MubujkxczRjbcvU0UGdUWrB0XMd7pktOQEMU9A==
+version=1.2.15
+file=oyna-bicim-1.2.15.bin
+size=4067035
+sha256=807037912630a8dbb1ef4f85e8db3f238b65cbd5d81079169726be982228bb1b
+ru=• «Панно»: новые рисунки «Овальные лепестки», «Плетёные соты» и «Звезда из ромбов»\n• В одном панно можно ставить несколько цветов: щёлкните по детали на рисунке\n• Для высокой стены детали с размерами стоят сбоку, рисунок крупнее\n• Кнопки со значком и словом у всех списков
+uz=• «Panno»: yangi naqşlar — oval barglar, toqima uyalar va romblardan yulduz\n• Bitta pannoda bir neçta rang qöyiş mumkin: rasmdagi detalni bosing\n• Baland devorda detallar ölçamlari bilan yonda turadi, rasm kattaroq\n• Hamma röyxatlarda belgili va sözli tugmalar
