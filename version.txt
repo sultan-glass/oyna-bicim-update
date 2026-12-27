@@ -1,7 +1,7 @@
-ZhD/zzwq/iLG5kdTJ++bREFsqBgmwwFelw826o4tz8sJG4HR0X2eTliypyw0VEaOStkHsfu+F3lDWnrr2Iw7fg==
-version=1.2.12
-file=oyna-bicim-1.2.12.bin
-size=4049215
-sha256=926c31a7714a86d06ff7a42da4e10ea03a8da344834869e768ce8162e3932141
-ru=• Настоящее стекло и зеркало на карте, в «Панно» и в «Цехе»\n• Фацет и еврокромка видны на деталях, ширина фацета пишется в названии\n• Живой блик на детали под мышкой\n• «Панно»: новые картинки выбора, резка косыми полосами экономит стекло
-uz=• Xarita, «Panno» va «Ustaxona»da haqiqiy oyna va közgu körinişi\n• Fatset va yevroqirra detallarda körinadi, fatset kengligi nomida yoziladi\n• Sichqonça ostidagi detalda jonli yaltiraş\n• «Panno»: yangi tanlov rasmlari, qiya tasmalar bilan kesiş oynani tejaydi
+VCmRcHQZ15j4dNYRTzf5d/GecFpCG+uIA7s6v8sL8zpoCPTMm+FFh++Tsbb2mVJ+8NK5m6w4xe6T3rsBtp11Cg==
+version=1.2.13
+file=oyna-bicim-1.2.13.bin
+size=4051667
+sha256=a53a58f9fb3960a6379316b672e5b8afb89532a1dbb77f565f9a443eb3ae616c
+ru=• Блик играет на самом стекле: полосы света проплывают по детали под мышкой\n• «Панно»: сколько штук целых и половинок, по размерам и зеркалам\n• Золотое зеркало\n• В списке зеркал видно цвет, зеркала стоят первыми
+uz=• Yaltiraş oynaning özida: yoruğlik yöllari detal böylab suzib ötadi\n• «Panno»: neçta butun va neçta yarimta, ölçam va közgular böyiça\n• Oltin rang közgu\n• Közgular röyxatida rangi körinadi, közgular birinçi turadi
