@@ -1,7 +1,7 @@
-VbDTfyP0/zk806bKnhDYHWW81SESlzOOszGeInvnuHbQLmM1HeDyOeVDydRUkx3j5lpyNXAe83vCXeWM1bDdaw==
-version=1.2.21
-file=oyna-bicim-1.2.21.bin
-size=4115597
-sha256=902b8c1b905d1c0990201ba356e35707a880045f1027da2562c14ae9be7d237a
-ru=• Новый вид: чёрное прозрачное стекло, на карте стекло и зеркало как настоящие\n• Автосохранение: заказ из базы сохраняется сам после каждой правки\n• Если отключился свет, программа сама откроет заказ там, где вы остановились\n• При закрытии с несохранёнными изменениями спросит: сохранить, не сохранять или отмена\n• Журнал сохранений (Ctrl+J): открыть прежний вид заказа, выбрать и удалить записи\n• Кнопка «Закрыть» теперь внизу, рядом с «Расчёт»
-uz=• Yangi köriniş: qora şaffof oyna, kartada oyna va közgu xuddi haqiqiydek\n• Avtosaqlaş: bazadagi buyurtma har bir özgarişdan keyin özi saqlanadi\n• Çiroq öçib qolsa, dastur buyurtmani töxtagan joyingizda özi oçadi\n• Yopişda saqlanmagan özgarişlar bölsa söraydi: saqlaş, saqlamaslik yoki bekor qiliş\n• Saqlaşlar jurnali (Ctrl+J): buyurtmaning avvalgi holatini oçiş, yozuvlarni tanlaş va öçiriş\n• «Yopiş» tugmasi endi pastda, hisoblaş tugmasi yonida
+6/JUWj0CiK6w8vEv5iQlNzsN1LozzRiFfNTa8f+T+Gr8nmt5jcIovIP8x/it418nqFz3cFOLs//tEPkkL3t84w==
+version=1.2.22
+file=oyna-bicim-1.2.22.bin
+size=4121032
+sha256=03ef345dabee23094576d842a4b51397c3f29bd63c6f25a9ff936466f3404d5e
+ru=• Карта раскроя на настоящем столе резки: сукно, отверстия для воздуха, край с линейкой\n• Вокруг фигурных деталей видна вся заготовка, на ней косые линии, и размер для резки виден сразу\n• После расчёта кнопка «Панно на стене»: сразу показывает панно целиком
+uz=• Biçiş kartasi haqiqiy kesiş stolida: mato, havo teşiklari, çizğiçli çet\n• Şakldor detallar atrofida butun bölak qiya çiziqlar bilan körinadi, kesiş ölçami darrov bilinadi\n• Hisoblaşdan keyin «Panno devorda» tugmasi: pannoni darrov tölaligiça körsatadi
