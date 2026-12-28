@@ -1,7 +1,7 @@
-x435poGExl2lygFrJXBQ1l9G2LNDQdVLIvxXGxUUlBHnu5A6YQLs2dhElkqcRky0P2rb8WblzPvJP23bT6Qe5w==
-version=1.2.18
-file=oyna-bicim-1.2.18.bin
-size=4084567
-sha256=574a2966511ce528e975d47b921b428ea095fb042c69786433befe81c51e8abd
-ru=• Новый вид: прозрачное стекло и выпуклые кнопки\n• Карта: крупные цифры и понятный список деталей справа\n• Палочки под размером показывают обработку: одна палочка — одна сторона, две — обе\n• Новый итоговый лист: размеры сверху вниз, метры по каждой кромке\n• Печать: две карты на одном листе А4\n• Круглые детали: запас 10 см на отлом\n• Большие заказы и база открываются быстрее
-uz=• Yangi körinish: shaffof oyna va qavariq tugmalar\n• Karta: öng tomonda yirik raqamlar va tushunarli detallar röyxati\n• Ölçam ostidagi çiziq ishlovni bildiradi: bitta — bir tomon, ikkita — ikkala tomon\n• Yangi yakuniy varaq: ölçamlar yuqoridan pastga, har bir qirra metri alohida\n• Çop etish: bitta A4 varaqda ikkita karta\n• Dumaloq detallar: sindirish uçun 10 sm zaxira\n• Katta buyurtmalar va baza tezroq oçiladi
+KeZZHN5nM47SZcOBno1wETDt/MNGMP8vQcyU9XRaY8Kbi2mgHrYBHleNwlXDLBc0/1V7MSlyQRkD8sqSwZzJ5g==
+version=1.2.19
+file=oyna-bicim-1.2.19.bin
+size=4089310
+sha256=2b555d8789702e8fb4b1c0002c99126a373548df2bfc9d9a392ecad5c42f449c
+ru=• Панно: чертёж для мастеров, которые клеят зеркала на стену\n• На чертеже высота от низа и расстояние от левого края, рядом рисунок каждой детали с размерами и количеством\n• Меню «Заказ» → «Панно» → «Печать чертежа для монтажа», можно сохранить в PDF
+uz=• Panno: közguni devorga yopiştiradigan ustalar uçun çizma\n• Çizmada pastdan balandlik va çap çetdan masofa, yonida har bir detalning rasmi, ölçami va soni\n• «Buyurtma» → «Panno» → «Montaj çizmasini çop etiş», PDFga saqlasa ham böladi
