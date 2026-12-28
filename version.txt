@@ -1,7 +1,7 @@
-6/JUWj0CiK6w8vEv5iQlNzsN1LozzRiFfNTa8f+T+Gr8nmt5jcIovIP8x/it418nqFz3cFOLs//tEPkkL3t84w==
-version=1.2.22
-file=oyna-bicim-1.2.22.bin
-size=4121032
-sha256=03ef345dabee23094576d842a4b51397c3f29bd63c6f25a9ff936466f3404d5e
-ru=• Карта раскроя на настоящем столе резки: сукно, отверстия для воздуха, край с линейкой\n• Вокруг фигурных деталей видна вся заготовка, на ней косые линии, и размер для резки виден сразу\n• После расчёта кнопка «Панно на стене»: сразу показывает панно целиком
-uz=• Biçiş kartasi haqiqiy kesiş stolida: mato, havo teşiklari, çizğiçli çet\n• Şakldor detallar atrofida butun bölak qiya çiziqlar bilan körinadi, kesiş ölçami darrov bilinadi\n• Hisoblaşdan keyin «Panno devorda» tugmasi: pannoni darrov tölaligiça körsatadi
+VEzjsQfsvAOhf+n8fBcA7u6KnFtIi3RjS5/pCu0wpS9wU3PfVwPmOzotIrKMMGSQs3x24Y/VShQBZqdPB0IefQ==
+version=1.2.23
+file=oyna-bicim-1.2.23.bin
+size=4128265
+sha256=f12dd47abbefd116fd4ec3fe1cc17bd3b6c77a09f71d8c417da0512a7ae74ff8
+ru=• На листе остаётся один большой полезный остаток вместо нескольких узких\n• При сохранении можно записать клиента, телефон и примечание\n• Автосохранение включается сверху, над темой\n• Нежные звуки: стекло, стеклорез, кнопки. Выключаются на главном окне
+uz=• Varaqda bir neçta tor qoldiq örniga bitta katta foydali qoldiq qoladi\n• Saqlaşda mijoz, telefon va izohni yozib qöyiş mumkin\n• Avtomatik saqlaş yuqorida, mavzu ustida yoqiladi\n• Mayin tovuşlar: oyna, oyna kesgiç, tugmalar. Asosiy oynada öçiriladi
