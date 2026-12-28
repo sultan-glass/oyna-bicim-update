@@ -1,7 +1,7 @@
-GF6ZoyB5AyCpqHq0gXSrwyMc3+3wdeCmVPdueNIvEBq1kanmnnZwjA1c8OSnEMtGqTRs6nDJCQnUExNbqN/n+w==
-version=1.2.24
-file=oyna-bicim-1.2.24.bin
-size=4130661
-sha256=c8a4ca69f384dff7c65488cfcb56cf9268b00e625e6784d54dc5dede236058fe
-ru=• Исправлены звуки: в 1.2.23 они молчали\n• «Справка» → «Отзыв или ошибка»: напишите, что понравилось, чего не хватает и что сломалось\n• Ключ можно заказать кнопкой «Заказать в Telegram». Эту переписку видим только вы и мы
-uz=• Tovuşlar tuzatildi: 1.2.23 da ular çiqmas edi\n• Yordam menyusida «Fikr yoki xato»: nima yoqdi, nima yetişmayapti va nima buzildi, yozing\n• Kalitni «Telegramda buyurtma» tugmasi bilan buyurtma qiliş mumkin. Bu yozişmani faqat siz va biz köramiz
+dV6aXYxwxDbVIjSwL8RvNOqYT7PuH4vVvmxhBNrYaA+ZrLq4WsYzS+SFT1FbJhgXvNfnGEsHho3SaQAwIDFyfA==
+version=1.2.25
+file=oyna-bicim-1.2.25.bin
+size=4111823
+sha256=a541711a234e6f42b5a53c1a96c460e6b8ba32d366481a9a1e4c3f58852760bb
+ru=• «Размеры с фото»: почерк читается заметно точнее, мелкие строки находятся лучше\n• Программа понимает больше записей: «10.900×600, 5», «900:600=5»\n• На тёмных и зернистых снимках меньше лишних строк
+uz=• «Fotodan ölçamlar»: qölyozma ança aniqroq öqiladi, mayda satrlar yaxşiroq topiladi\n• Dastur köproq yozuvlarni tuşunadi: «10.900×600, 5», «900:600=5»\n• Qoronği va donador suratlarda ortiqça satrlar kamroq
