@@ -1,7 +1,7 @@
-a7XR32CJNZkJ6bv4WJHQuX3cjJ0j9y3mqu1+zB60+fKPzkilLB7Acp4nA0uIf8p13jOTAhEyUj+WIi6yDedpgw==
-version=1.2.20
-file=oyna-bicim-1.2.20.bin
-size=4099074
-sha256=4e67f6790f91d5928a3a61d3e9903aa17c93a78515534e8d70cc9d2481295d4f
-ru=• Запас на отлом у острых углов: 5 см к заготовке, можно поменять. У лепестков и капель запас со всех сторон\n• Карта на печать чёрно-белая, размер стоит на каждой косой полосе\n• Чертёж для мастеров печатается прямо из окна «Панно» или вместе с картой, по галочке\n• Панно предупреждает о слишком узких деталях, размер ставится в «Параметры программы» → «Панно»\n• Кнопка «Закрыть»: убрать заказ с экрана (Ctrl+W)\n• Старые заказы с сотами, ромбами, лепестками и срезанными углами нужно рассчитать заново
-uz=• Ötkir burçaklarda sindiriş uçun zapas: zagotovkaga 5 sm, özgartirsa böladi. Yaproq va tomçilarda zapas hamma tomondan\n• Karta oq-qora çop etiladi, ölçam har bir qiya polosada yozilgan\n• Ustalar uçun çizma «Panno» oynasidan yoki karta bilan birga, belgi qöyib çop etiladi\n• Panno juda ensiz detallar haqida ogohlantiradi, ölçam dastur sozlamalarida, «Panno» bölimida\n• «Yopiş» tugmasi: buyurtmani ekrandan yopiş (Ctrl+W)\n• Uyali, rombli, yaproqli va burçagi kesilgan eski buyurtmalarni qayta hisoblaş kerak
+VbDTfyP0/zk806bKnhDYHWW81SESlzOOszGeInvnuHbQLmM1HeDyOeVDydRUkx3j5lpyNXAe83vCXeWM1bDdaw==
+version=1.2.21
+file=oyna-bicim-1.2.21.bin
+size=4115597
+sha256=902b8c1b905d1c0990201ba356e35707a880045f1027da2562c14ae9be7d237a
+ru=• Новый вид: чёрное прозрачное стекло, на карте стекло и зеркало как настоящие\n• Автосохранение: заказ из базы сохраняется сам после каждой правки\n• Если отключился свет, программа сама откроет заказ там, где вы остановились\n• При закрытии с несохранёнными изменениями спросит: сохранить, не сохранять или отмена\n• Журнал сохранений (Ctrl+J): открыть прежний вид заказа, выбрать и удалить записи\n• Кнопка «Закрыть» теперь внизу, рядом с «Расчёт»
+uz=• Yangi köriniş: qora şaffof oyna, kartada oyna va közgu xuddi haqiqiydek\n• Avtosaqlaş: bazadagi buyurtma har bir özgarişdan keyin özi saqlanadi\n• Çiroq öçib qolsa, dastur buyurtmani töxtagan joyingizda özi oçadi\n• Yopişda saqlanmagan özgarişlar bölsa söraydi: saqlaş, saqlamaslik yoki bekor qiliş\n• Saqlaşlar jurnali (Ctrl+J): buyurtmaning avvalgi holatini oçiş, yozuvlarni tanlaş va öçiriş\n• «Yopiş» tugmasi endi pastda, hisoblaş tugmasi yonida
