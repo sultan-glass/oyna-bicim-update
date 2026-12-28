@@ -1,7 +1,7 @@
-B7wvQD4JAogKk58rAAAHX54nLGY+qDWGKHLmNh27cHXZfA14jmxKq+fe9HldJlbq51JY0WNMURLaW3//eqUbyw==
-version=1.2.16
-file=oyna-bicim-1.2.16.bin
-size=4068273
-sha256=f1606cd4f57809bca62fd8e3b33da32f85621952ab4b900a781cce2a0b01385c
-ru=• Карта: если деталь тянут на лист из другого стекла или зеркала, программа прямо у детали пишет, почему нельзя\n• Над листами видно, какое это стекло или зеркало, если в заказе их несколько
-uz=• Karta: detal boşqa oyna varağiga surilsa, dastur nega bölmasligini detal yonida yozadi\n• Buyurtmada bir neçta oyna bölsa, har bir varaq ustida qaysi oyna ekani körinadi
+x435poGExl2lygFrJXBQ1l9G2LNDQdVLIvxXGxUUlBHnu5A6YQLs2dhElkqcRky0P2rb8WblzPvJP23bT6Qe5w==
+version=1.2.18
+file=oyna-bicim-1.2.18.bin
+size=4084567
+sha256=574a2966511ce528e975d47b921b428ea095fb042c69786433befe81c51e8abd
+ru=• Новый вид: прозрачное стекло и выпуклые кнопки\n• Карта: крупные цифры и понятный список деталей справа\n• Палочки под размером показывают обработку: одна палочка — одна сторона, две — обе\n• Новый итоговый лист: размеры сверху вниз, метры по каждой кромке\n• Печать: две карты на одном листе А4\n• Круглые детали: запас 10 см на отлом\n• Большие заказы и база открываются быстрее
+uz=• Yangi körinish: shaffof oyna va qavariq tugmalar\n• Karta: öng tomonda yirik raqamlar va tushunarli detallar röyxati\n• Ölçam ostidagi çiziq ishlovni bildiradi: bitta — bir tomon, ikkita — ikkala tomon\n• Yangi yakuniy varaq: ölçamlar yuqoridan pastga, har bir qirra metri alohida\n• Çop etish: bitta A4 varaqda ikkita karta\n• Dumaloq detallar: sindirish uçun 10 sm zaxira\n• Katta buyurtmalar va baza tezroq oçiladi
