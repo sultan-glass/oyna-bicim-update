@@ -1,7 +1,7 @@
-KeZZHN5nM47SZcOBno1wETDt/MNGMP8vQcyU9XRaY8Kbi2mgHrYBHleNwlXDLBc0/1V7MSlyQRkD8sqSwZzJ5g==
-version=1.2.19
-file=oyna-bicim-1.2.19.bin
-size=4089310
-sha256=2b555d8789702e8fb4b1c0002c99126a373548df2bfc9d9a392ecad5c42f449c
-ru=• Панно: чертёж для мастеров, которые клеят зеркала на стену\n• На чертеже высота от низа и расстояние от левого края, рядом рисунок каждой детали с размерами и количеством\n• Меню «Заказ» → «Панно» → «Печать чертежа для монтажа», можно сохранить в PDF
-uz=• Panno: közguni devorga yopiştiradigan ustalar uçun çizma\n• Çizmada pastdan balandlik va çap çetdan masofa, yonida har bir detalning rasmi, ölçami va soni\n• «Buyurtma» → «Panno» → «Montaj çizmasini çop etiş», PDFga saqlasa ham böladi
+a7XR32CJNZkJ6bv4WJHQuX3cjJ0j9y3mqu1+zB60+fKPzkilLB7Acp4nA0uIf8p13jOTAhEyUj+WIi6yDedpgw==
+version=1.2.20
+file=oyna-bicim-1.2.20.bin
+size=4099074
+sha256=4e67f6790f91d5928a3a61d3e9903aa17c93a78515534e8d70cc9d2481295d4f
+ru=• Запас на отлом у острых углов: 5 см к заготовке, можно поменять. У лепестков и капель запас со всех сторон\n• Карта на печать чёрно-белая, размер стоит на каждой косой полосе\n• Чертёж для мастеров печатается прямо из окна «Панно» или вместе с картой, по галочке\n• Панно предупреждает о слишком узких деталях, размер ставится в «Параметры программы» → «Панно»\n• Кнопка «Закрыть»: убрать заказ с экрана (Ctrl+W)\n• Старые заказы с сотами, ромбами, лепестками и срезанными углами нужно рассчитать заново
+uz=• Ötkir burçaklarda sindiriş uçun zapas: zagotovkaga 5 sm, özgartirsa böladi. Yaproq va tomçilarda zapas hamma tomondan\n• Karta oq-qora çop etiladi, ölçam har bir qiya polosada yozilgan\n• Ustalar uçun çizma «Panno» oynasidan yoki karta bilan birga, belgi qöyib çop etiladi\n• Panno juda ensiz detallar haqida ogohlantiradi, ölçam dastur sozlamalarida, «Panno» bölimida\n• «Yopiş» tugmasi: buyurtmani ekrandan yopiş (Ctrl+W)\n• Uyali, rombli, yaproqli va burçagi kesilgan eski buyurtmalarni qayta hisoblaş kerak
