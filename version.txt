@@ -1,7 +1,7 @@
-VEzjsQfsvAOhf+n8fBcA7u6KnFtIi3RjS5/pCu0wpS9wU3PfVwPmOzotIrKMMGSQs3x24Y/VShQBZqdPB0IefQ==
-version=1.2.23
-file=oyna-bicim-1.2.23.bin
-size=4128265
-sha256=f12dd47abbefd116fd4ec3fe1cc17bd3b6c77a09f71d8c417da0512a7ae74ff8
-ru=• На листе остаётся один большой полезный остаток вместо нескольких узких\n• При сохранении можно записать клиента, телефон и примечание\n• Автосохранение включается сверху, над темой\n• Нежные звуки: стекло, стеклорез, кнопки. Выключаются на главном окне
-uz=• Varaqda bir neçta tor qoldiq örniga bitta katta foydali qoldiq qoladi\n• Saqlaşda mijoz, telefon va izohni yozib qöyiş mumkin\n• Avtomatik saqlaş yuqorida, mavzu ustida yoqiladi\n• Mayin tovuşlar: oyna, oyna kesgiç, tugmalar. Asosiy oynada öçiriladi
+GF6ZoyB5AyCpqHq0gXSrwyMc3+3wdeCmVPdueNIvEBq1kanmnnZwjA1c8OSnEMtGqTRs6nDJCQnUExNbqN/n+w==
+version=1.2.24
+file=oyna-bicim-1.2.24.bin
+size=4130661
+sha256=c8a4ca69f384dff7c65488cfcb56cf9268b00e625e6784d54dc5dede236058fe
+ru=• Исправлены звуки: в 1.2.23 они молчали\n• «Справка» → «Отзыв или ошибка»: напишите, что понравилось, чего не хватает и что сломалось\n• Ключ можно заказать кнопкой «Заказать в Telegram». Эту переписку видим только вы и мы
+uz=• Tovuşlar tuzatildi: 1.2.23 da ular çiqmas edi\n• Yordam menyusida «Fikr yoki xato»: nima yoqdi, nima yetişmayapti va nima buzildi, yozing\n• Kalitni «Telegramda buyurtma» tugmasi bilan buyurtma qiliş mumkin. Bu yozişmani faqat siz va biz köramiz
